@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.gnu.org/software/gperf"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "gperf",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "gperf"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.3-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "455ed684bce648cea39f8a12c6ac7a9dce7a460dfcdfcadb3b65cb9675674263"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "3ffd03fc2f711edaaa464611e800ec1342443fadc0128ceb36b221a7fb7690dc"
+        }
+      ],
+      "purl": "pkg:rpm/gperf@3.3-1",
+      "type": "library",
+      "version": "3.3-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fd87e0aba7e43ae054837afd6cd4db03a3f2693deb3619085e6ed9d8d9604ad8"
+        }
+      ],
+      "name": "gperf-3.3.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "http://ftp.gnu.org/gnu/gperf/gperf-3.3.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "gperf-3.3.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.gnu.org/software/gperf"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "gperf",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "gperf"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.3-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "455ed684bce648cea39f8a12c6ac7a9dce7a460dfcdfcadb3b65cb9675674263"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "3ffd03fc2f711edaaa464611e800ec1342443fadc0128ceb36b221a7fb7690dc"
+        }
+      ],
+      "purl": "pkg:rpm/gperf@3.3-1",
+      "type": "library",
+      "version": "3.3-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

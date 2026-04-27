@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "gperf-3.3.tar.gz",
+      "gost12": "687af740984d73737868c2f03576e3b00936c82720ff18b9218a334a75d2fc7e",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "gperf-3.3.tar.gz",
+      "remote_url": "http://ftp.gnu.org/gnu/gperf/gperf-3.3.tar.gz",
+      "sha256": "fd87e0aba7e43ae054837afd6cd4db03a3f2693deb3619085e6ed9d8d9604ad8",
+      "size": 1831294,
+      "token": "http://ftp.gnu.org/gnu/gperf/gperf-3.3.tar.gz",
+      "wanted": "gperf-3.3.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "gperf",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "3.3-1",
+    "name": "gperf",
+    "release": "1",
+    "version": "3.3"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "gperf.spec",
+    "gost12": "26b2c4a51be9e3b71751a9d56ef9d00e63fb6ba6850dbb4d90eafb94bbea0c2c",
+    "preprocessed_sha256": "6c743293a22d960e16c44a7519d389484b58802deb1dea1f8f47a772627b15bd",
+    "sha256": "455ed684bce648cea39f8a12c6ac7a9dce7a460dfcdfcadb3b65cb9675674263"
+  }
+}
